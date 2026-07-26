@@ -1,0 +1,38 @@
+{
+  description = "A Nix flake dev environment for writing typst document";
+  inputs = {
+    nixpkgs.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
+    flake-utils.url = "github:numtide/flake-utils";
+  };
+  outputs =
+    {
+      self,
+      nixpkgs,
+      flake-utils,
+    }:
+    flake-utils.lib.eachDefaultSystem (
+      system:
+      let
+        pkgs = nixpkgs.legacyPackages.${system};
+      in
+      {
+        devShells = {
+          default = pkgs.mkShell {
+
+            packages = with pkgs; [
+
+              # Nix
+              nil
+              alejandra
+
+              # Typst
+              typst
+              tinymist
+
+              just
+            ];
+          };
+        };
+      }
+    );
+}

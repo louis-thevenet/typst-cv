@@ -1,0 +1,7 @@
+*/*.pdf
+*.pdf
+#fontawesome/
+*.pdf
+*/*.pdf
+.direnv/
+.envrc

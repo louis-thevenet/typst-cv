@@ -1,0 +1,35 @@
+name: Upload_cv
+on: push
+permissions: write-all
+jobs:
+  build_release:
+    environment: "CV build"
+    runs-on: "ubuntu-latest"
+    steps:
+      - name: checkout
+        uses: actions/checkout@v2
+        with:
+          fetch-depth: 0
+
+      - name: setup just
+        uses: extractions/setup-just@v2
+
+      - name: setup typst
+        uses: typst-community/setup-typst@v3
+
+      - name: release
+        env:
+          PHONE: ${{ secrets.PHONE }}
+          EMAIL_ADDR: ${{ secrets.EMAIL_ADDR }}
+        run: just compile-cv
+      - uses: "marvinpinto/action-automatic-releases@latest"
+        with:
+          repo_token: "${{ secrets.GITHUB_TOKEN }}"
+          automatic_release_tag: "latest"
+          title: "new cv"
+          files: |
+            ./output/CV_fr.pdf
+            ./output/CV_en.pdf
+            
+
+
