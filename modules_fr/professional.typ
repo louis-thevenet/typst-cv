@@ -3,7 +3,7 @@
 #cvSection("Expériences professionelles")
 
 #cvEntry(
-  title: [Stage Ingénieur Logiciel: Simulateur d'essaims de drones avec Unreal Engine],
+  title: [Stage Ingénieur Logiciel : Simulateur d'essaims de drones avec Unreal Engine],
   society: [Thales],
   date: [February 2026 – August 2026],
   location: [Elancourt, France],
