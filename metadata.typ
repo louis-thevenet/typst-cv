@@ -10,7 +10,6 @@
   phone: sys.inputs.at("phone", default: ""),
   email: sys.inputs.at("email", default: ""),
   linkedin: "louis-thevenet-4113b5282",
-  homepage: "portfolio.ltvnt.com",
   //custom-1: (icon: "", text: "example", link: "https://example.com"),
   //gitlab: "mintyfrankie",
   //orcid: "0000-0000-0000-0000",
@@ -21,9 +20,9 @@
 /* Language-specific */
 // Add your own languages while the keys must match the varLanguage variable
 #let headerQuoteInternational = (
-  "": [Engineering student in software developpement at ENSEEIHT, seeking a full-time position starting September 2026. ],
-  "en": [Engineering student in software developpement at ENSEEIHT, seeking a full-time position starting September 2026. ],
-  "fr": [Ingénieur Logiciel prochainement diplômé de l'ENSEEIHT, disponible en CDI *à partir de septembre 2026*.],
+  "": [Software Engineer],
+  "en": [Software Engineer],
+  "fr": [Ingénieur logiciel],
 )
 #let cvFooterInternational = (
   "": "Curriculum vitae",

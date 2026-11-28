@@ -1,12 +1,26 @@
 #import "../brilliant-CV/template.typ": *
 
-#cvSection("Expériences professionelles")
+#cvSection("Expériences professionnelles")
+
+#cvEntry(
+  title: [Ingénieur logiciel],
+  society: [Thales Services Numériques - Mission pour Thales LAS],
+  date: [Septembre 2026 - présent],
+  location: [Élancourt, France],
+  logo: "../src/logos/thales.jpeg",
+  description: [
+    - Développement de l’interface de pilotage d’essaims de drones en C++ et QML avec Qt 6
+    - Poursuite du développement du simulateur sous Unreal Engine commencé durant mon stage
+    - Appui à l’équipe sur le projet principal incluant du travail software et hardware
+  ],
+  tags: ("C++", "QT6", "QML", "Unreal Engine 5"),
+)
 
 #cvEntry(
   title: [Stage Ingénieur Logiciel : Simulateur d'essaims de drones avec Unreal Engine],
   society: [Thales],
-  date: [February 2026 – August 2026],
-  location: [Elancourt, France],
+  date: [Février 2026 – août 2026],
+  location: [Élancourt, France],
   logo: "../src/logos/thales.jpeg",
   description: [
     - Développement du simulateur avec Unreal Engine en C++
@@ -29,17 +43,7 @@
     - Adapté la pile logicielle SlapOS afin d'assurer la compatibilité complète avec NixOS
     // - Etudié les limites des approches classiques de distribution logicielle (Docker & Nixpkgs) dans un contexte industriel.
   ],
-  tags: ("Nix", "NixOS", "Buildout", "SlapOS", "Python"),
 )
-#cvEntry(
-  title: [Vacataire Informatique à l'oral du TIPE],
-  society: [Service concours écoles d'ingénieurs],
-  date: [Été 2024],
-  location: [Toulouse, France],
-  logo: "../src/logos/scei.png",
-  description: "Résolution des problèmes informatiques et humains, accompagnement des candidats jusqu'à leur salle d'oral et gestion du matériel.",
-)
-
 // #cvEntry(
 //   title: [Coordinateur de séances de tutorat],
 //   society: [ENSEEIHT],

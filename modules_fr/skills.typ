@@ -15,8 +15,8 @@
     #cvSkill(type: [Technique], info: list(
       marker: "‣",
       "Rust, C++, Java, Python",
-      "Unreal Engine, MATLAB",
-      "Git, SQL, Linux",
+      "Qt 6, QML, Unreal Engine",
+      "Git, SQL, Linux, MATLAB",
     ))
   ],
   [#cvSkill(type: [Centres d'intérêt], info: list(

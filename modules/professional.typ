@@ -3,6 +3,20 @@
 #cvSection("Professional Experience")
 
 #cvEntry(
+  title: [Software Engineer],
+  society: [Thales Services Numériques - Assignment with Thales LAS],
+  date: [September 2026 - present],
+  location: [Élancourt, France],
+  logo: "../src/logos/thales.jpeg",
+  description: [
+    - Develop the drone swarm control interface in C++ and QML using Qt 6
+    - Continue developing the Unreal Engine simulator from my internship
+    - Support the team on the main project in both software and hardware
+  ],
+  tags: ("C++", "QT6", "QML", "Unreal Engine 5"),
+)
+
+#cvEntry(
   title: [Software Engineering Internship: Drone Swarm Simulator with Unreal Engine],
   society: [Thales],
   date: [February 2026 – August 2026],
@@ -26,16 +40,6 @@
     - Integrated the Nix package manager into the SlapOS deployment system to replace Ansible and improve reproducibility
     - Adapted the SlapOS software stack to ensure full compatibility with NixOS
   ],
-  tags: ("Nix", "NixOS", "Buildout", "SlapOS", "Python"),
-)
-
-#cvEntry(
-  title: [IT Temporary Worker for the Oral TIPE],
-  society: [Service concours écoles d'ingénieurs],
-  date: [Summer 2024],
-  location: [Toulouse, France],
-  logo: "../src/logos/scei.png",
-  description: [Resolved technical and human issues, guided candidates to their oral exam rooms, and managed equipment.],
 )
 
 // #cvEntry(
